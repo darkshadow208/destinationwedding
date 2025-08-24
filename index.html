@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+  
+
+    <!-- Bootstrap 5: framework CSS para diseño responsivo y componentes UI -->
+    <link
+      href="lib/bootstrap-5.2.3-dist/bootstrap-5.2.3-dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+  
+    <!-- Font Awesome: librería de íconos vectoriales -->
+    <link
+      href="lib/fontawesome/fontawesome-free-6.7.2-web/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Animate.css: librería para animaciones CSS -->
+    <link rel="stylesheet" href="lib/animatecss/animate.min.css" />
+
+    <!-- Splide: otra librería para sliders/carouseles -->
+   
+
+   
+
+    <!-- jQuery: librería JavaScript para manipulación del DOM y compatibilidad -->
+   
+
+  
+
+    <!-- Favicon para navegadores (32x32) -->
+    <link
+      rel="icon"
+      href="uploads/cropped-Tu-San-Agustin_favicon-32x32.webp"
+      sizes="32x32"
+      alt="tusanagustin favicon 32x32"
+    />
+    <!-- Favicon para dispositivos Android (192x192) -->
+    <link
+      rel="icon"
+      href="uploads/cropped-Tu-San-Agustin_favicon-192x192.webp"
+      sizes="192x192"
+      alt="tusanagustin favicon 192x192"
+    />
+    <!-- Icono para dispositivos Apple (iOS) -->
+    <link
+      rel="apple-touch-icon"
+      href="uploads/cropped-Tu-San-Agustin_favicon-180x180.webp"
+      alt="tusanagustin apple touch icon 180x180"
+    />
+    <!-- Icono para Windows Tiles -->
+    <meta
+      name="msapplication-TileImage"
+      content="uploads/cropped-Tu-San-Agustin_favicon-270x270.webp"
+    />
+    <!-- Estilos personalizados del sitio -->
+    <link rel="stylesheet" href="css/style.css" />
+
+ <link rel="stylesheet" href="lib/splide/splide.min.css" />
+
+
+<div class="main">
+
+      
+            <div class="top-bar" id="topBar">
+      <div class="container-fluid">
+        <div
+          class="d-flex align-items-center justify-content-center flex-wrap flex-column-mobile"
+        >
+          <!-- Logo arriba -->
+          <div class="logo-section" style="padding-right: 10px">
+            <img
+              src="uploads/Tu-San-Agustin_Logo.webp"
+              alt="tusanagustin logo San Agustín"
+              class="top-logo"
+            />
+          </div>
+          <!-- Teléfono -->
+          <div class="phone-section d-flex align-items-center">
+            <span class="numero">
+              <span class="llamanos" style="font-weight: 100">Llámanos:</span>
+               <a style="color: white; text-decoration: none;" href="https://api.whatsapp.com/send/?phone=573168753305"><i class="fa fa-phone me-2"></i>(+57) 316 875 33 05</a> </span>
+            
+          </div>
+          <!-- Íconos sociales -->
+          <div class="social-icons me-3">
+            <a
+              href="https://facebook.com/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://instagram.com/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="https://tiktok.com/@tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+            <a
+              href="https://pinterest.es/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-pinterest"></i
+            ></a>
+            <a
+              href="https://co.linkedin.com/company/tu-san-agust%C3%ADn"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="https://youtube.com/user/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="https://flickr.com/photos/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-flickr"></i
+            ></a>
+            <a
+              href="https://wa.me/573168753305"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+          </div>
+          <!-- Botón de cambio de idioma -->
+          <div class="language-toggle">
+             <button class="btn-language" onclick="toggleLanguage()">
+              <img src="uploads/colombia.webp" alt="tusanagustin bandera colombia" id="bandera">
+              <span class="lang-text">ES</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navbar principal: barra de navegación superior con enlaces a secciones internas (usa Bootstrap) -->
+    <nav class="navbar navbar-expand-lg main-navbar" id="mainNavbar">
+      <div class="container-fluid">
+        <!-- Botón hamburguesa para móviles -->
+        <button
+          class="navbar-toggler d-lg-none"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú centrado -->
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/eventos">Eventos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/servicios">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/lugares">Lugares</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/historias">Historias</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/blog">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/nosotros">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link btn-contacto" href="https://api.whatsapp.com/send/?phone=573168753305&text=Hola%21&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Offcanvas para móviles: menú lateral que aparece en dispositivos pequeños -->
+    <div
+      class="offcanvas offcanvas-start custom-offcanvas"
+      tabindex="-1"
+      id="offcanvasNavbar"
+    >
+      <div class="offcanvas-header">
+        <img
+          src="uploads/Tu-San-Agustin_Logo.webp"
+          alt="tusanagustin logo San Agustín"
+          class="offcanvas-logo"
+        />
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Eventos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Lugares</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Historias</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Nosotros</a>
+          </li>
+          <li class="nav-item mt-3">
+            <a class="btn btn-contacto-mobile w-100" href="https://api.whatsapp.com/send/?phone=573168753305&text=Hola%21&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">Contacto</a>
+          </li>
+        </ul>
+
+        <div class="mt-4 pt-4 border-top border-light">
+          <div class="text-white mb-3 d-flex align-items-center">
+            <i class="fab fa-whatsapp me-2"></i>
+            <span>(+57) 316 875 38 05</span>
+          </div>
+          <div class="social-icons-mobile">
+            <a href="https://facebook.com/tusanagustin" class="me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/tusanagustin" class="me-3"><i class="fab fa-instagram"></i></a>
+            <a href="https://tiktok.com/@tusanagustin/" class="me-3"><i class="fab fa-tiktok"></i></a>
+            <a href="https://pinterest.es/tusanagustin/" class="me-3"><i class="fab fa-pinterest"></i></a>
+            <a href="https://co.linkedin.com/company/tu-san-agust%C3%ADn" class="me-3"><i class="fab fa-linkedin"></i></a>
+            <a href="https://youtube.com/user/tusanagustin/" class="me-3"><i class="fab fa-youtube"></i></a>
+          </div>
+
+          <!-- Botón de idioma móvil -->
+          <div class="mt-3">
+                <button class="btn-language" onclick="toggleLanguage()">
+              <img src="uploads/colombia.webp" alt="tusanagustin bandera colombia" id="bandera2">
+              <span class="lang-text2">ES</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<div class="banner-container">
+        <h1 class="main-text">Inviados, Vuelos y Etiqueta</h1>
+    </div>
+
+
+<section class="matrimonio-section">
+        <div class="matrimonio-container">
+            <div class="matrimonio-content">
+                <h2 class="matrimonio-main-title">
+                   
+                    <span class="title-teal">La Guía Realista y Estética para una
+Destination Wedding Bien Logísticao</span>
+                </h2>
+                
+                <div class="matrimonio-text-content">
+                    <p class="matrimonio-paragraph">
+Hay bodas. Y luego están <span style="color: #4DABA0;">  las bodas que importan.</span>
+Las que no solo celebran el amor, sino que lo visten, lo ambientan, lo sirven con cócteles de
+autor y lo cierran con una ovación. Si vas a cruzar fronteras para casarte, que sea para
+crear algo digno de ser recordado —y fotografiado— por razones correctas.
+Estas no son simples ideas. Son mandamientos para la pareja que entiende que una boda
+de destino es mucho más que elegir un lugar exótico y esperar que el atardecer haga el
+trabajo. <span style="color: #4DABA0;">No basta con estar enamorados. También hay que tener gusto. </span> Empezamos:                    </p>
+                    
+                
+                </div>
+                
+                <div class="wedding-video-container">
+                <div class="video-thumbnail-wrapper">
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/izm011a5e54?si=E78N-sHn-8ImVkOP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                        
+                       
+                    </div>
+                    
+                </div>
+            </div>
+           
+          
+           <div class="matrimonio-text-content">
+                    <p class="matrimonio-paragraph">
+En una boda de destino, la cortesía y la logística bailan juntas con delicadeza. ¿Los invitados
+deben costear su viaje? Sí, si la experiencia lo vale. La clave está en  <span style="color: #4DABA0;">ofrecer claridad desde el
+primer correo</span>: detalla fechas, itinerario y tarifas sugeridas desde el inicio. No es obligatorio
+pagar por todos, pero sí es tu deber <span style="color: #4DABA0;">facilitarlo todo al nivel de un concierge de hotel cinco
+estrellas. </span> Negocia bloqueos en hoteles con tarifas preferenciales, propone paquetes
+cerrados y acompaña cada mensaje con una promesa: “Tu única tarea será celebrar”.
+Y si tienes invitados esenciales con presupuesto limitado, ahí sí: subsidia, sorprende o apoya.
+Porque si van a volar por ti... que sea para aterrizar en algo inolvidable.v        </p>
+                    
+                
+                </div>
+          </div>
+        </div>
+    </section>
+
+  
+  <section class="v0-unique-section-container">
+    <header class="v0-unique-section-header">
+        <h1 class="v0-unique-main-title">¿Quién paga qué?</h1>
+        <h2 class="v0-unique-sub-title">Una regla editorial (y matemática)</h2>
+    </header>
+
+    <p class="v0-unique-description-paragraph">
+        No, no estás obligada a cubrir el vuelo y el hotel de 80 personas. Pero <span class="v0-unique-highlight-text">tampoco puedes enviar una invitación sin instrucciones claras</span> y pretender que todos sonrían desde el avión. Aquí va una fórmula básica:
+    </p>
+
+   <div class="v0-unique-table-wrapper">
+        <table class="v0-unique-cost-table">
+            <thead>
+                <tr>
+                    <th class="v0-unique-table-header v0-unique-text-align-left">Concepto</th>
+                    <th class="v0-unique-table-header v0-unique-text-align-right">Valor estimado por persona (USD)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="v0-unique-table-cell v0-unique-text-align-left">Vuelo desde Miami</td>
+                    <td class="v0-unique-table-cell v0-unique-text-align-right">$320</td>
+                </tr>
+                <tr>
+                    <td class="v0-unique-table-cell v0-unique-text-align-left">Hotel 3 noches</td>
+                    <td class="v0-unique-table-cell v0-unique-text-align-right">$240</td>
+                </tr>
+                <tr>
+                    <td class="v0-unique-table-cell v0-unique-text-align-left">Alimentación parcial</td>
+                    <td class="v0-unique-table-cell v0-unique-text-align-right">$100</td>
+                </tr>
+                <tr>
+                    <td class="v0-unique-table-cell v0-unique-text-align-left">Traslados & extras</td>
+                    <td class="v0-unique-table-cell v0-unique-text-align-right">$40</td>
+                </tr>
+                <tr class="v0-unique-total-row">
+                    <td class="v0-unique-table-cell v0-unique-text-align-left">Total por invitado</td>
+                    <td class="v0-unique-table-cell v0-unique-text-align-right">$700 USD</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="v0-unique-footer-paragraph">
+        Ahora multiplícalo por 2 si vienen en pareja: <span class="v0-unique-highlight-text">$1.400 USD</span>. Es un gasto considerable. Por eso, <span class="v0-unique-highlight-text">planifica como si fueras un hotel boutique con agenda cultural.</span>
+    </p>
+
+    
+    <div class="wedding-video-container">
+                <div class="video-thumbnail-wrapper">
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/pyEk9TZMZF4?si=Fh2Yg0dRCUXyiY99" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                       
+                    </div>
+                    
+                </div>
+    
+    
+</section>
+
+  
+
+
+
+
+
+
+
+<section class="seccion-principal-estrategias">
+    <header class="encabezado-seccion-estrategias">
+        <h1 class="titulo-principal-estrategias">Estrategias logística</h1>
+        <h2 class="subtitulo-estrategias">Elegantes y Sensatas</h2>
+        <h3 class="titulo-destacado-estrategias">Bloqueos de hotel: tu mejor carta</h3>
+    </header>
+
+    <p class="parrafo-descripcion-estrategias">
+        Negocia tarifas grupales con 2 o 3 hoteles cercanos (de diferentes categorías).
+        Asegúrate de incluir desayuno, traslado al evento y late checkout. Es un gesto elegante y práctico
+    </p>
+
+   <div class="wedding-video-container">
+                <div class="video-thumbnail-wrapper">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FfMPRmLOxJQ?si=NNh8TDj7WbbrwMru&controls=0&showinfo=0&rel=0&autoplay=0&mute=1&loop=1&playlist=FfMPRmLOxJQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                        
+                       
+                    </div>
+                    
+                </div>
+</section>
+
+<section class="seccion-invitados-principal">
+    <header class="encabezado-invitados">
+        <h1 class="titulo-invitados">¿Debo pagarle algo a mis invitados?</h1>
+    </header>
+
+    <div class="contenido-invitados">
+        <p class="parrafo-regla">La regla no escrito es esta:</p>
+
+        <p class="subtitulo-lista-invitados">Si debes cubrir:</p>
+        <ul class="lista-invitados">
+            <li>Welcome kit (regalo de llegada)</li>
+            <li>Transporte al lugar del evento</li>
+            <li>Alimentación durante la boda (cóctel, cena, after)</li>
+            <li>Actividades si son parte del evento principal</li>
+        </ul>
+
+        <p class="subtitulo-lista-invitados">Puedes considerar cubrir (si son pocos):</p>
+        <ul class="lista-invitados">
+            <li>Alojamiento parcial de invitados clave (padres, abuelos, padrinos)</li>
+            <li>Un almuerzo extra o brunch al día siguiente</li>
+        </ul>
+
+        <p class="subtitulo-lista-invitados">No estás obligad@ a cubrir:</p>
+        <ul class="lista-invitados">
+            <li>Vuelos</li>
+            <li>Alimentación fuera del evento</li>
+            <li>Gastos personales</li>
+        </ul>
+
+        <p class="subtitulo-lista-invitados">Ejemplo elegante:</p>
+        <ul class="lista-invitados">
+            <li>Tienes 50 invitados. Decides apoyar con una noche de hotel</li>
+            <li>para 10 personas clave.</li>
+            <li>- Costo por noche por habitación doble: $80 USD.</li>
+            <li>- Total: 10 habitaciones x $80 = $800 USD</li>
+            <li>- Un gesto que vale oro... pero no arruina tu presupuesto.</li>
+        </ul>
+    </div>
+
+    <div class="wedding-video-container">
+                <div class="video-thumbnail-wrapper">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4F9MmHC_af4?si=t2xrILBrcy-3vJdt&controls=0&showinfo=0&rel=0&autoplay=0&mute=1&loop=1&playlist=FfMPRmLOxJQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                        
+                       
+                    </div>
+                    
+                </div>
+</section>
+
+<main class="main-container">
+        <section class="content-section">
+            <h1 class="heading-text">
+                ¿Cómo comunicarlo sin parecer <span class="accent-color">brusco@</span>?
+            </h1>
+            <p class="subheading-text">
+                Aquí un ejemplo de texto editorialmente correcto para tu Save the Date digital:
+            </p>
+
+            <!-- First content block -->
+            <div class="separator-container">
+                <div class="line-vertical"></div>
+            </div>
+            <blockquote class="quote-text">
+                “Estamos felices de contar contigo para un fin de semana inolvidable en el corazón del Eje Cafetero. Hemos reservado un cupo de habitaciones a tarifa especial en hoteles aliados. Una guía completa te será enviada pronto para que disfrutes sin preocupaciones.”
+            </blockquote>
+
+            <!-- Second content block -->
+            <div class="separator-container">
+                <div class="line-vertical"></div>
+               
+            </div>
+            <p class="body-text">
+                Luego, en la guía de logística, puedes detallar que el viaje y hospedaje corren por cuenta de cada asistente, pero que tendrás actividades especiales, transporte al evento y detalles de cortesía incluidos.
+            </p>
+
+            <!-- Video block -->
+            <div class="separator-container">
+                <div class="line-vertical"></div>
+              
+            </div>
+            <div class="video-container">
+                <iframe
+                    width="100%"
+                    height="315"
+                    src="https://www.youtube.com/embed/WfQfUylEGFI?si=2wTzRYZuGv1b2FQW"
+                    title="YouTube video player for San Agustín Weddings"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                ></iframe>
+            </div>
+
+            <!-- Button block -->
+            <div class="separator-container">
+                <div class="line-vertical"></div>
+               
+            </div>
+            <button class="contact-button" onclick="window.location.href='https://api.whatsapp.com/send/?phone=573168753305&text=Hola%21&type=phone_number&app_absent=0'">
+                Contáctanos para más asesoría
+            </button>
+        </section>
+    </main>
+    
+<section class="about-awards-main-section">
+        <div class="about-awards-container">
+            <!-- Logo Section -->
+            
+             
+            <!-- Main Content Grid -->
+            <div class="content-grid-layout">
+                <!-- Left Side - About Us -->
+                <div class="about-us-content-block">
+                     <div class="company-logo-section">
+                <div class="">
+                    <img src="img/Tu-San-Agustin_Logo_verde-300x156.webp" alt="" class="img-fluid logopremios" style="    width: 28%;">
+                </div>
+            </div>
+                  <h2 class="about-section-title" style="    text-align: center">
+                    
+                      <span class="title-teal-highlight" style="text-align: center;">Conócenos</span><br>
+                        ¿Quiénes somos?
+                    </h2>
+                     
+                 <div class="about-us-description-wrapper">
+  <div class="about-us-line"></div>
+  <p class="company-description-text">
+    Somos Tu San Agustín, la empresa líder en operación 
+    de eventos. Con más de 35 años, ofrecemos soluciones 
+    integrales y personalizadas para cualquier tipo 
+    de evento.
+  </p>
+</div>
+                     
+                    <button class="about-cta-button" onclick="window.open('https://tusanagustin.com', '_blank'  )
+    ">Ver más</button>
+                </div>
+                
+                <!-- Right Side - Awards Carousel -->
+                <div class="awards-carousel-section">
+                    <h2 class="awards-section-title">
+                        Premios y<br>
+                        Certificaciones
+                    </h2>
+                    
+                    <div class="awards-carousel-wrapper">
+                        <div class="splide awards-splide-slider" id="awards-carousel">
+                            <div class="splide__track">
+                                <ul class="splide__list">
+                                    <li class="splide__slide">
+                                        <div class="award-slide-content">
+                                            <div class="award-logo-container">
+                                                <img src="img/091a2262-95c1-4ae8-b6f6-c81d3d355212.webp" alt="tusanagustin Latin American Wedding Awards" class="">
+                                            </div>
+                                           
+                                        </div>
+                                    </li>
+                                    <li class="splide__slide">
+                                        <div class="award-slide-content">
+                                            <div class="award-logo-container">
+                                                <img src="img/c7cf509a-680d-4469-8347-4411334a9891.webp" alt="tusanagustin Excellence Award" class="">
+                                            </div>
+                                            
+                                           
+                                        </div>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      
+
+ <section class="credentials-statistics-section">
+        <div class="credentials-main-container">
+            <div class="credentials-grid-layout">
+                <!-- Rating Column -->
+                <div class="credential-item-block">
+                    <h3 class="credential-title-text">Calificación anual</h3>
+                    <div class="rating-display-container">
+                       
+                      
+                       <img src="img/logo1.webp" alt="tusanagustin annual rating logo" style="
+    width: 144px;
+    height: 174px;">
+                    </div>
+                </div>
+
+                <!-- Tourism Registry Column -->
+                <div class="credential-item-block">
+                    <h3 class="credential-title-text">Registro Nacional<br>de Turismo</h3>
+                    <div class="tourism-logo-container">
+                       <img src="img/logo2.webp" alt="tusanagustin National Tourism Registry Logo">
+                    </div>
+                </div>
+
+                <!-- Accreditation Column -->
+                <div class="credential-item-block">
+                    <h3 class="credential-title-text">Acreditación<br>Mercantil</h3>
+                    <div class="accreditation-logo-container">
+                       <img src="img/Logo.webp" alt="tusanagustin Mercantile Accreditation Logo">
+                    </div>
+                </div>
+
+                <!-- Recognition Column -->
+                <div class="credential-item-block">
+                    <h3 class="credential-title-text">Reconocimiento</h3>
+                    <div class="recognition-display-container">
+                      <img src="img/Screenshot_5.webp" alt="tusanagustin Recognition Logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+ <footer class="main-footer-section">
+        <div class="footer-content-container">
+            <div class="footer-grid-layout">
+                <!-- Left Section - Logo and Social Media -->
+                <div class="footer-brand-section">
+                    <div class="footer-logo-container">
+                        <div class="">
+                                                <img src="img/Tu-San-Agustin_Logo_verde-300x156.webp" alt="tusanagustin logo verde" class="img-fluid logopremios" style="    width: 58%;">
+
+                        </div>
+                    </div>
+                    <p class="social-follow-text">Síguenos @tusanagustin</p>
+                    <div class="social-media-grid">
+                        <div class="social-icons-row">
+                            <!-- Instagram -->
+                            <a href="https://www.instagram.com/tusanagustin/" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/573168753305?text=" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                </svg>
+                            </a>
+                            <!-- Facebook -->
+                            <a href="https://www.facebook.com/tusanagustin/" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="social-icons-row">
+                            <!-- Pinterest -->
+                            <a href="https://www.pinterest.es/tusanagustin/_saved/" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.748-1.378 0 0-.599 2.282-.744 2.840-.282 1.084-1.064 2.456-1.549 3.235C9.584 23.815 10.77 24.001 12.017 24.001c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                                </svg>
+                            </a>
+                            <!-- Flickr -->
+                            <a href="https://www.flickr.com/photos/tusanagustin/" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M0 12c0 2.05.33 4.06.94 5.94C1.56 19.39 2.81 20.64 4.36 21.26c1.88.61 3.89.94 5.94.94s4.06-.33 5.94-.94c1.55-.62 2.8-1.87 3.42-3.42.61-1.88.94-3.89.94-5.94s-.33-4.06-.94-5.94C18.64 4.61 17.39 3.36 15.84 2.74 13.96 2.13 11.95 1.8 9.9 1.8s-4.06.33-5.94.94C2.41 3.36 1.16 4.61.54 6.16.33 7.04 0 9.05 0 12zm6 0c0-1.66 1.34-3 3-3s3 1.34 3 3-1.34 3-3 3-3-1.34-3-3zm9 0c0-1.66 1.34-3 3-3s3 1.34 3 3-1.34 3-3 3-3-1.34-3-3z"/>
+                                </svg>
+                            </a>
+                            <!-- YouTube -->
+                            <a href="https://www.youtube.com/user/tusanagustin" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                            </a>
+
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Columns -->
+                <!-- Navigation Columns -->
+                <div class="footer-nav-column">
+                    <ul class="footer-nav-list">
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/">Inicio</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/eventos">Eventos</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/servicios">Servicios</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/lugares">Lugares</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/planers">Planners</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/artistas">Artistas</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/historias">Historias</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/blog">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-column">
+                    <ul class="footer-nav-list">
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/contacto">Contacto</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/nosotros">Sobre nosotros</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/preguntas-frecuentes">Preguntas frecuentes</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/condiciones-legales">Condiciones legales</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/politica-de-privacidad">Política de privacidad</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/mapa-del-sitio">Mapa del sitio</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-column">
+                    <ul class="footer-nav-list">
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/trabaja-con-nosotros">¡Trabaja con nosotros!</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/registro-planners">Events & Wedding Planners</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/registro-artistas">Artistas y espectáculos</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/registro-lugares">Lugares para Eventos</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/registro-proveedores">Proveedores</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contact and Payment Section -->
+            <div class="footer-bottom-section">
+                <div class="contact-info-block">
+                    <h3 class="contact-title">Contáctanos</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fa fa-phone"></i></span>
+                            <a href="https://api.whatsapp.com/send/?phone=573168753305" class="contact-text">+57 316 875 3305</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉</span>
+                            <a href="mailto:contacto@tusanagustin.com" class="contact-text">contacto@tusanagustin.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="payment-methods-block">
+                    <h3 class="payment-title"><a href="https://www.tusanagustin.com/medios-de-pago">Medios de pago</a></h3>
+                    <div class="payment-logos-container">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_07.webp" alt="tusanagustin payment Mastercard logo" class="payment-logo">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_08.webp" alt="tusanagustin payment Visa logo" class="payment-logo">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_09.webp" alt="tusanagustin payment PayPal logo" class="payment-logo">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_10.webp" alt="tusanagustin payment PSE logo" class="payment-logo">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_11.webp" alt="tusanagustin payment Wompi logo" class="payment-logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright Section -->
+        <div class="footer-copyright-section">
+            <p class="copyright-text">© 1988 - 2025 Tu San Agustín</p>
+        </div>
+    </footer>
+</body>
+<script src="lib/splide/splide.min.js"></script>
+
+ <script src="js/main.js"></script>
+ <script src="lib/bootstrap-5.2.3-dist/bootstrap.bundle.min.js"></script>
+</html>
